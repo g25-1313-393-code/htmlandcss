@@ -1,0 +1,47 @@
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f7f7fb;
+    color: #222;
+}
+
+
+nav {
+    background: #a3df01;
+    padding: 12px;
+    text-align: center;
+}
+
+nav a {
+    color: #dbeafe;
+    text-decoration: none;
+    margin: 0 12px;
+    display: inline-block; 
+}
+
+nav a:hover {
+    color: #ffffff;
+}
+
+
+main {
+    max-width: 900px;
+    margin: 24px auto;
+    padding: 0 16px;
+}
+
+
+input, 
+textarea, 
+button {
+    font: inherit;
+    display: block;       
+    width: 100%;           
+    box-sizing: border-box; 
+    margin-bottom: 12px;
+}
+
+button {
+    cursor: pointer;
+}
